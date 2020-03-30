@@ -18,3 +18,7 @@
 
 * Dump and Load inventory files; share them with other users!
 * Items store the item ID and various other values; sprites are generated with text displaying the stored values/flags.
+* Hotkeys:
+   * Control: View item
+   * Shift: Set item
+   * Alt: Delete item
