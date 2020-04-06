@@ -1,8 +1,17 @@
+## Game Structure
+
+To understand how the game works, think of the map as a coordinate grid, with each cell (X,Y) being a single tile. Each tile can have a different model & collision/interact-ability rules.
+
+The game stores the tiles in a Top->Down, Left->Right order, as opposed to storing them per-acre in a Left->Right, Top->Bottom order.
+
+Coordinates/Acres:
+* Ocean acres are not included in the terrain map. (This is the same as dropped/placed items!)
+* Beach acres are included in the terrain map. Do note that not all can be changed in game, depending on the acre. 
+   * Only the grassy tiles can be changed. Sand, rocks, river mouths, docks, and ocean-side beach tiles cannot be changed.
+
 ## Summary
 
 NHSE provides a terrain editor, allowing you to modify the map terrain without the restrictions imposed by the game terraforming rules.
-
-To understand how the game works, think of the map as a coordinate grid, with each cell (X,Y) being a single tile. Each tile can have a different model & collision/interact-ability rules.
 
 **It is recommended to back up your map prior to making any edits.**
 
@@ -25,8 +34,6 @@ Tiles have the following properties:
 A tile's **Unknown** fields are currently undocumented. If you're able to decipher how the game uses these fields, please document them and share it to the community!
 
 ## Export/Import
-
-The game stores the tiles in a Top->Down, Left->Right order, as opposed to storing them per-acre in a Left->Right, Top->Bottom order.
 
 * Export/Import all tiles to share your map terrain.
 * Export/Import an acre to back up a single acre (16,16). 
