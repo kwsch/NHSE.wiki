@@ -1,0 +1,41 @@
+## Summary
+
+NHSE provides a terrain editor, allowing you to modify the map terrain without the restrictions imposed by the game terraforming rules.
+
+To understand how the game works, think of the map as a coordinate grid, with each cell (X,Y) being a single tile. Each tile can have a different model & collision/interact-ability rules.
+
+**It is recommended to back up your map prior to making any edits.**
+
+* Terrain Tiles are laid out in a grid matching the game's map. 
+* You can move the viewport to view a different area of the map by clicking on the Map image, or changing the viewed acre combobox / arrow buttons.
+* Right click a tile to see the available actions:
+   * View: Loads the tile's data to the tile editor.
+   * Set: Writes the tile editor data to the requested tile.
+   * Delete: Resets the tile back to *Base* (flat terrain without elevation).
+* Alternatively, the Ctrl, Shift, and Alt key + Mouse click to do the respective actions (above) without right clicking.
+
+## Tiles
+
+Tiles have the following properties:
+* UnitModel type, which tells the game which terrain model to load for the tile when generating the map. 
+* Elevation, which tells the game how high the tile is off of the ground level (0).
+* Rotation ???
+* Edging style ???
+
+A tile's **Unknown** fields are currently undocumented. If you're able to decipher how the game uses these fields, please document them and share it to the community!
+
+## Export/Import
+
+The game stores the tiles in a Top->Down, Left->Right order, as opposed to storing them per-acre in a Left->Right, Top->Bottom order.
+
+* Export/Import all tiles to share your map terrain.
+* Export/Import an acre to back up a single acre (16,16). 
+   * The program will automatically grab/place the correct tiles.
+   * Ensure the correct acre is selected before exporting/importing. Double check the suggested file name!
+
+## Bulk Manipulation
+
+The program allows you to do modifications to all tiles on the map. Bulk manipulations are provided for convenience, if you are wanting to overhaul your map.
+* Zero out all elevation (does not remove cliffs).
+* Set the current tile (in the Tile Editor at the top right) everywhere.
+
