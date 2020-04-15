@@ -5,9 +5,10 @@ To understand how the game works, think of the map as a coordinate grid, with ea
 The game stores the tiles in a Top->Down, Left->Right order, as opposed to storing them per-acre in a Left->Right, Top->Bottom order.
 
 Coordinates/Acres:
-* Ocean acres are not included in the terrain map. (This is the same as dropped/placed items!)
-* Beach acres are included in the terrain map. Do note that not all can be changed in game, depending on the acre. 
+* Ocean acres are not included in the terrain map. The ocean acres are not traversable, hence not having data.
+* Beach acres are included in the terrain map. Do note that not all tiles can be changed in game, depending on the acre. 
    * Only the grassy tiles can be changed. Sand, rocks, river mouths, docks, and ocean-side beach tiles cannot be changed.
+   * You may still place items with the Field Item Editor on the beach, but be wary of invisible walls for the wavefront.
 
 ## Summary
 
@@ -46,3 +47,8 @@ The program allows you to do modifications to all tiles on the map. Bulk manipul
 * Zero out all elevation (does not remove cliffs).
 * Set the current tile (in the Tile Editor at the top right) everywhere.
 
+## Field Item Editor
+
+Similar to the Terrain Editor, NHSE provides a field item editor to indicate what items are dropped, and the ability to modify what is placed. Compared to a single Terrain tile, a Field Item tile is 1/4th the size (it is 2x2 to fit into a Terrain tile). This allows half-coordinates for placing items, although the game might not allow you to do so naturally.
+
+Each placed item has a root tile, which then has "extension" tiles that point back to the root node. If an item is 3x3, it will have a root node in the top left corner, followed by 8 extension tiles to occupy the rest of the item's space. The program will indicate these extension items with crude directional lines (which point back to the root tile).
