@@ -16,6 +16,10 @@ NHSE provides two methods for RAM Manipulation:
    * Check the checkboxes to make the window sync with the game. Any changes will be copied to the game, and vice versa. 
    * If you are having issues with FailValidate, you can turn off the validation checkbox.
 
+## Accessing these features
+* You don't need to load a save file to access the RAM/Item injectors. From the main window (the small window, not the editor), press **CTRL-H** to bring up the hex editor, or **CTRL-I** to bring up the item editor.
+* If you've opened your save file, you can access them from the editor window via the menu ribbon at the top, or you can use the same hotkeys as described above.
+
 ## Troubleshooting
 
 At the time this wiki was written, the Release version of sys-botbase you should use is v1.3, as dmnt-cheat compatibility is unstable.
