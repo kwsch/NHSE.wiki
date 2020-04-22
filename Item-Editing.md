@@ -20,3 +20,6 @@ Hotkeys are provided for left clicking on items:
 * Shift-Click: Set the item (as above)
 * Alt-Click: Delete the item (as above).
 * Control-Alt-Click: Clone the item to all visible item slots.
+
+Other tips:
+* Hold control when clicking Load to instead read a cheat code from clipboard. If no text is found, the program will ask for a file to load instead. This is useful to load in cheats as opposed to `.nhi` files.
