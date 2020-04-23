@@ -16,6 +16,11 @@ NHSE provides two methods for RAM Manipulation:
    * Check the checkboxes to make the window sync with the game. Any changes will be copied to the game, and vice versa. 
    * If you are having issues with FailValidate, you can turn off the validation checkbox.
 
+* Pocket Item Offsets: Use the corresponding offset for the version of the game you are playing.
+   * V1.0: ???
+   * V1.1: AC3B90C0
+   * V1.2: AC4723D0
+
 ## Accessing these features without a save file
 * You don't need to load a save file to access the RAM/Item injectors. From the main window (the small window, not the editor), press **CTRL-H** to bring up the hex editor, or **CTRL-I** to bring up the item editor.
 
