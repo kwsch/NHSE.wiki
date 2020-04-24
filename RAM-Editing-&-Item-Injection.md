@@ -30,7 +30,7 @@ At the time this wiki was written, the Release version of sys-botbase you should
 
 Q - _My read/writes appear invalid?_
 
-A - You likely have cheats enabled, Disable them as they will cause issues. This may require you to restart the game if you don't have cheats enabled. Known cheats are Atmosphere, EdiZon, Tesla, Checkpoint.
+A - You likely have cheats enabled, Disable them as they will cause issues. This may require you to restart the game / reboot the console if you don't have cheats enabled. Known cheats are Atmosphere, EdiZon, Tesla, Checkpoint.
 
 Q - _How do I disable cheats?_
 
