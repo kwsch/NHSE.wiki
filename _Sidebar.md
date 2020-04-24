@@ -6,6 +6,7 @@
    * [Item Editing](https://github.com/kwsch/NHSE/wiki/Item-Editing)
    * [Terrain Editor](https://github.com/kwsch/NHSE/wiki/Terrain-Editor)
    * [Field Item Editor](https://github.com/kwsch/NHSE/wiki/Field-Item-Editor)
+   * [Villager Editor](https://github.com/kwsch/NHSE/wiki/Villager-Editor)
 1. Utility
    * [RAM Edits](https://github.com/kwsch/NHSE/wiki/RAM-Editing-&-Item-Injection)
    * [Data Dumps](https://github.com/kwsch/NHSE/wiki/Program-Dumps)
