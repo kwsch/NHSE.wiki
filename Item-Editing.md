@@ -23,3 +23,22 @@ Hotkeys are provided for left clicking on items:
 
 Other tips:
 * Hold control when clicking Load to instead read a cheat code from clipboard. If no text is found, the program will ask for a file to load instead. This is useful to load in cheats as opposed to `.nhi` files.
+
+### DIY Recipes
+
+NHSE displays DIY recipe items differently. When you select the "DIY recipe" item, a second drop-down will be visible allowing you to select the item-recipe that the DIY recipe will teach. All other controls will be hidden, as the DIY recipe does not use those values.
+
+### Flowers
+
+Flowers use the data stored within an item differently than regular items. What is stored?
+* Gene (inheritance) data for flower breeding.
+    * Red / Red alleles
+    * Yellow / Yellow alleles
+    * White / White alleles
+    * Shade / Shade alleles.
+* Flag if it has been watered by the player / villager / rain.
+* Amount of days it has been watered for.
+* Flag of unique visitors who have watered it.
+* Flag if the flower has been watered by a golden tool.
+
+Click the "Days" label to set all flags/values for a super-stud flower! Hold ALT when clicking to clear all values instead.
