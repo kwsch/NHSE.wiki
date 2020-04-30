@@ -1,6 +1,6 @@
 ## Behavior
 
-* Items always have a default quantity of 1. Items that can stack use the "count" value to track how many *extra* the item has. If the count of an item is 7, then you have a total of 8.
+* Items always have a default quantity of 1. Items that can stack use the "count" value to track how many *extra* the item has. If the `Count` of an item is 7 in NHSE, then you have a total of 8 of the item stack in-game.
 * Flags are used to determine the color/variation of the item.
 * Durability is stored in uses, counting upwards. Whenever the uses hits the threshold for that item, it breaks.
 * Some items are handled differently. Please read the following sections for more information.
