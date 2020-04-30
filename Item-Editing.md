@@ -3,8 +3,7 @@
 * Items always have a default quantity of 1. Items that can stack use the "count" value to track how many *extra* the item has. If the count of an item is 7, then you have a total of 8.
 * Flags are used to determine the color/variation of the item.
 * Durability is stored in uses, counting upwards. Whenever the uses hits the threshold for that item, it breaks.
-* DIY Recipes use the Count variable to store which recipe ID it teaches when used.
-   * Refer to `RecipeList.cs` for a list of recipe IDs. Use the recipe ID, not the item ID.
+* Some items are handled differently. Please read the following sections for more information.
 
 ## Summary
 
