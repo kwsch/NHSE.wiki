@@ -1,8 +1,6 @@
 ## Behavior
 
 * Put a folder named "items" with the English named item sprites in order to load image sprites. These are not included with the executable -- you must find them [elsewhere](https://github.com/KingLycosa/acnhpoker/releases/tag/0.0001) (NHSE will not curate the list for you).
-
-
 * Items always have a default quantity of 1. Items that can stack use the "count" value to track how many *extra* the item has. If the `Count` of an item is 7 in NHSE, then you have a total of 8 of the item stack in-game.
 * Flags are used to determine the color/variation of the item.
 * Durability is stored in uses, counting upwards. Whenever the uses hits the threshold for that item, it breaks.
