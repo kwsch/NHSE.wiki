@@ -42,14 +42,7 @@ Tiles have the following properties:
 * Rotation ???
 * Edging style ???
 
-## Export/Import
-
-* Export/Import all tiles to share your map terrain.
-* Export/Import an acre to back up a single acre (16,16). 
-   * The program will automatically grab/place the correct tiles.
-   * Ensure the correct acre is selected before exporting/importing. Double check the suggested file name!
-
-## Bulk Manipulation
+## Terrain Tile Bulk Manipulation
 
 The program allows you to do modifications to all tiles on the map. Bulk manipulations are provided for convenience, if you are wanting to overhaul your map.
 * Zero out all elevation (does not remove cliffs).
@@ -65,9 +58,17 @@ Each placed item has a root tile, which then has "extension" tiles that point ba
 
 If the tile is an extension (indicated by Item ID = 0xFFFD), then it will be displayed as such. The data for the item is interpreted differently from the root node, as it needs to instead include the extension dimensions and the type of item the root node is, rather than the default item structure.
 
-## Bulk Removal
+## Field Item Bulk Removal
 
 NHSE provides multiple options to remove items from the map. By default, they are only removed from the currently viewed grid spaces. To have the removal apply to all tiles on the map, hold SHIFT when selecting the removal option.
 
 * Remove Objects: Removes all non-held items, such as Stone, Tree, Weed, Fence, etc.
 * Remove Held Items: Removes all held items that were manually placed by your player character; not things that are morphed into terrain objects like Trees, Flowers, or Fences.
+
+## Export/Import
+
+* Export/Import all tiles to share your map terrain and items (separately).
+* Export/Import an acre to back up a single acre.
+   * The program will automatically grab/place the correct tiles.
+   * Ensure the correct acre is selected before exporting/importing. Double check the suggested file name!
+* Export/Import your building list and be sure to take note of the Plaza coordinates.
