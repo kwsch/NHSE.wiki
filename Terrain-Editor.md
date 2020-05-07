@@ -1,4 +1,4 @@
-The terrain editor will be removed in future updates. All terrain editing functions have been merged into the Field Item Editor.
+The terrain editor will be removed in future updates. All terrain editing functions have been merged into the Field Item Editor. Refer to the [associated wiki page](https://github.com/kwsch/NHSE/wiki/Field-Item-Editor) for more details.
 
 ## Game Structure
 
@@ -48,7 +48,3 @@ A tile's **Unknown** fields are currently undocumented. If you're able to deciph
 The program allows you to do modifications to all tiles on the map. Bulk manipulations are provided for convenience, if you are wanting to overhaul your map.
 * Zero out all elevation (does not remove cliffs).
 * Set the current tile (in the Tile Editor at the top right) everywhere.
-
-## Field Item Editor
-
-Similar to the Terrain Editor, NHSE provides a field item editor to indicate what items are dropped, and the ability to modify what is placed. Refer to the [associated wiki page](https://github.com/kwsch/NHSE/wiki/Field-Item-Editor) for more details.
