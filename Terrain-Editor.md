@@ -1,3 +1,5 @@
+The terrain editor will be removed in future updates. All terrain editing functions have been merged into the Field Item Editor.
+
 ## Game Structure
 
 To understand how the game works, think of the map as a coordinate grid, with each cell (X,Y) being a single tile. Each tile can have a different model & collision/interact-ability rules.
