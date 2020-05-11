@@ -58,6 +58,8 @@ Each placed item has a root tile, which then has "extension" tiles that point ba
 
 If the tile is an extension (indicated by Item ID = 0xFFFD), then it will be displayed as such. The data for the item is interpreted differently from the root node, as it needs to instead include the extension dimensions and the type of item the root node is, rather than the default item structure.
 
+Normally, you don't have to worry about extension tiles as the program provides checkboxes to handle things automatically for you. If you want to manually manage extension tiles, turn off the associated checkboxes in the editor.
+
 ## Field Item Bulk Removal
 
 NHSE provides multiple options to remove items from the map. By default, they are only removed from the currently viewed grid spaces. To have the removal apply to all tiles on the map, hold SHIFT when selecting the removal option.
