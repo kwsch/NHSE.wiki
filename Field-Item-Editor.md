@@ -31,7 +31,7 @@ NHSE provides a combination terrain-field item editor, allowing you to modify th
 * Right click a tile to see the available actions:
    * View: Loads the tile's data to the tile editor.
    * Set: Writes the tile editor data to the requested tile.
-   * Delete: Resets the tile back to *Base* (flat terrain without elevation).
+   * Delete: Resets the tile (terrain = flat base without elevation, item = none).
 * Alternatively, the Ctrl, Shift, and Alt key + Mouse click to do the respective actions (above) without right clicking.
 
 ## Terrain Tiles
