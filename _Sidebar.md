@@ -9,3 +9,5 @@
 1. Utility
    * [RAM Edits](https://github.com/kwsch/NHSE/wiki/RAM-Editing-&-Item-Injection)
    * [Data Dumps](https://github.com/kwsch/NHSE/wiki/Program-Dumps)
+1. Other
+   * [Player Flags](https://github.com/kwsch/NHSE/wiki/Player-Flags)
