@@ -41,9 +41,8 @@ Tiles have the following properties:
 * Elevation, which tells the game how high the tile is off of the ground level (0).
 * Rotation??
 * Edging style: 
-> Center tiles use 8A (Such as: RoadWood 8A), corner tiles use 3C, edge tile use 5B
-> Set the Land Making Angle from 0-3 to match the edging style. 
-> For example, for 5B edge tiles, the left edge is 0, the bottom edge is 1, the right edge is 2, and the top edge is 3. For 3C corner tiles, the left top corner is 0, the left bottom is 1, the right bottom is 2, the right top is 3.
+ * Center tiles use 8A (Such as: RoadWood 8A), corner tiles use 3C, edge tile use 5B
+ * Set the Land Making Angle from 0-3 to match the edging style. For example, for 5B edge tiles, the left edge is 0, the bottom edge is 1, the right edge is 2, and the top edge is 3. For 3C corner tiles, the left top corner is 0, the left bottom is 1, the right bottom is 2, the right top is 3.
 
 
 ## Terrain Tile Bulk Manipulation
