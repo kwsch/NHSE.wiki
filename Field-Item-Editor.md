@@ -39,9 +39,10 @@ NHSE provides a combination terrain-field item editor, allowing you to modify th
 Tiles have the following properties:
 * UnitModel type, which tells the game which terrain model to load for the tile when generating the map. 
 * Elevation, which tells the game how high the tile is off of the ground level (0).
-* Rotation??
+* Rotation: Land Making Angle will set rotations. 0 is the default, 1-3 will make the tile rotate counter-clockwise 90 degrees.
 * Edging style: 
-   * Center tiles use 8A (Such as: RoadWood 8A), corner tiles use 3C, edge tile use 5B
+   * Edging styles are a little complicated. There are 20 styles. And if the wrong style was placed, the tile would look very unnatural. But if you just want to make a big square, use 8A, 3C, and 5B (see below details).
+   * Center tiles use 8A (Such as RoadWood 8A), corner tiles use 3C, edge tile use 5B
    * Set the Land Making Angle from 0-3 to match the edging style. For example, for 5B edge tiles, the left edge is 0, the bottom edge is 1, the right edge is 2, and the top edge is 3. For 3C corner tiles, the left top corner is 0, the left bottom is 1, the right bottom is 2, the right top is 3.
 
 
