@@ -18,11 +18,11 @@ NHSE provides two methods for RAM Manipulation:
 
 * Pocket Item Offsets: Use the corresponding offset for the version of the game you are playing.
    * V1.0: ???
-   * V1.1: AC3B90C0
-   * V1.2: AC4723D0
-   * V1.3: ABA526A8
-   * V1.4: ABADD888
-   * V1.5: ABC25840
+   * V1.1: `AC3B90C0`
+   * V1.2: `AC4723D0`
+   * V1.3: `ABA526A8`
+   * V1.4: `ABADD888`
+   * V1.5: `ABC25840`
 
 ## Accessing these features without a save file
 * You don't need to load a save file to access the RAM/Item injectors. From the main window (the small window, not the editor), press **CTRL-H** to bring up the hex editor, or **CTRL-I** to bring up the item editor.
