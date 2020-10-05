@@ -71,6 +71,13 @@ NHSE provides multiple options to remove items from the map. By default, they ar
 * Remove Objects: Removes all non-held items, such as Stone, Tree, Weed, Fence, etc.
 * Remove Held Items: Removes all held items that were manually placed by your player character; not things that are morphed into terrain objects like Trees, Flowers, or Fences.
 
+## Buildings
+
+Selecting `Field Items` gives the option to move, rotate, change the type, or remove buildings, bridges, inclines, and the plaza.
+
+Remove buildings, bridges, or inclines:
+* Click the building, bridge, or incline you'd like to remove from the menu shown and change the value for the `Building Type` to `0`.
+
 ## Export/Import
 
 * Export/Import all tiles to share your map terrain and items (separately).
