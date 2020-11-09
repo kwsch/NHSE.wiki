@@ -29,7 +29,7 @@ NHSE provides two methods for RAM Manipulation:
 
 ## Troubleshooting
 
-At the time this wiki was written, the Release version of sys-botbase you should use is v1.3, as dmnt-cheat compatibility is unstable.
+At the time this wiki was written, the Release version of sys-botbase you should use is v1.6.
 
 Q - _My read/writes appear invalid?_
 
