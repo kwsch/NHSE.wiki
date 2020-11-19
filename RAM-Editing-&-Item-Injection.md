@@ -23,6 +23,7 @@ NHSE provides two methods for RAM Manipulation:
    * V1.3: `ABA526A8`
    * V1.4: `ABADD888`
    * V1.5: `ABC25840`
+   * V1.6: `AD3C7FD8`
 
 ## Accessing these features without a save file
 * You don't need to load a save file to access the RAM/Item injectors. From the main window (the small window, not the editor), press **CTRL-H** to bring up the hex editor, or **CTRL-I** to bring up the item editor.
