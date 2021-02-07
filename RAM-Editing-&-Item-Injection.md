@@ -39,12 +39,18 @@ At the time this wiki was written, the Release version of sys-botbase you should
 
 Q - _My read/writes appear invalid?_
 
-A - You likely have cheats enabled, Disable them as they will cause issues. This may require you to restart the game / reboot the console if you don't have cheats enabled. Known cheats are Atmosphere, EdiZon, Tesla, Checkpoint.
+A - You likely have cheats enabled. Disable them as they will cause issues. This is usually because of Edizon's cheat engine (even if no cheats are loaded), Tesla, Capturesight, or layeredFS / game mods. Once you have made changes to remove cheats, reboot your Switch and try again. If you still cannot fix the problem after removing the known offenders, you may need to delete everything except the Nintendo folder and reinstall CFW.
 
-Q - _How do I disable cheats?_
+Q - _How do I disable cheats temporarily?_
 
-A - To disable Atmosphere cheats temporarily for a specific title, hold L whilst launching.
+A - To disable Atmosphere cheats temporarily for a specific title, hold L while launching the game.
 
-Q - _I'm getting error messages after connecting. How to troubleshoot?_
+Q - _I'm getting error messages after connecting. How do I troubleshoot?_
 
-A - Double check your WiFi settings, and ensure your console is close to your router. Try ping {ipaddress} in command prompt to ensure that the ping is low, and that your bot is not dropping packets.
+A - Double check your WiFi settings. Open Command Prompt and try to ``ping`` your IP to ensure that the ping is low and you are not dropping packets. If this fails, you have a problem with your connection setup. Ensure that:  
+1. You have properly installed sys-botbase correctly (this includes putting the files in the right place and restarting your Switch).
+2. Your IP is correct (check Homebrew Menu and press Y).
+3. Your port is 6000 (DO NOT CHANGE THIS).
+4. Your PC is on the same network as your Switch.
+5. You are either online in-game (open your gates) or running ldn_mitm.
+6. Your Switch is close enough to your router to reduce Wi-Fi errors.  
