@@ -1,6 +1,6 @@
 ## Summary
 
-By using [sys-botbase](https://github.com/olliz0r/sys-botbase/), we can remotely read and modify the game's RAM from our PC.
+By using [sys-botbase](https://github.com/olliz0r/sys-botbase/releases), we can remotely read and modify the game's RAM from our PC.
 
 * Using this functionality requires the sys-botbase sysmodule running on the console.
 * Your console must be on the same network as the PC running this program.
