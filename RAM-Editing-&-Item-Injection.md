@@ -41,9 +41,11 @@ Q - _My read/writes appear invalid?_
 
 A - You likely have cheats enabled. Disable them as they will cause issues. This is usually because of Edizon's cheat engine (even if no cheats are loaded), Tesla, Capturesight, or layeredFS / game mods. Once you have made changes to remove cheats, reboot your Switch and try again. If you still cannot fix the problem after removing the known offenders, you may need to delete everything except the Nintendo folder and reinstall CFW.
 
+
 Q - _How do I disable cheats temporarily?_
 
 A - To disable Atmosphere cheats temporarily for a specific title, hold L while launching the game.
+
 
 Q - _I'm getting error messages after connecting. How do I troubleshoot?_
 
