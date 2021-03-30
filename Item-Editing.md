@@ -29,7 +29,7 @@ Other tips:
 
 ### DIY Recipes
 
-NHSE displays DIY recipe items differently. When you select the "DIY recipe" item, a second drop-down will be visible allowing you to select the item-recipe that the DIY recipe will teach. All other controls will be hidden, as the DIY recipe does not use those values.
+NHSE displays DIY recipe items differently. When you select the "(DIY recipe)" item, a second drop-down will be visible allowing you to select the item-recipe that the DIY recipe will teach. All other controls will be hidden, as the DIY recipe does not use those values.
 
 Fossils and Message Bottles also behave in a similar manner.
 
