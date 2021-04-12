@@ -26,6 +26,7 @@ Hotkeys are provided for left clicking on items:
 
 Other tips:
 * Hold control when clicking Load to instead read a cheat code from clipboard. If no text is found, the program will ask for a file to load instead. This is useful to load in cheats as opposed to `.nhi` files.
+* Hover over the Item dropdown arrow to search for all items that contain the text currently in the textbox. The program will indicate an amount of exact item names that match.
 
 ### DIY Recipes
 
