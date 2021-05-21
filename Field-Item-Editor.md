@@ -45,6 +45,14 @@ Tiles have the following properties:
    * Center tiles use 8A (Such as RoadWood 8A), corner tiles use 3C, edge tile use 5B
    * Set the Land Making Angle from 0-3 to match the edging style. For example, for 5B edge tiles, the left edge is 0, the bottom edge is 1, the right edge is 2, and the top edge is 3. For 3C corner tiles, the left top corner is 0, the left bottom is 1, the right bottom is 2, the right top is 3.
 
+## Terrain Brushes
+
+Terrain brushes helps placing tiles with predefined UnitModel and rotation.
+Go in Terrain tab, select Terrain mode, and click Terrain brushes.
+Click on the tab of your choice, choose a tile/elevation and brush size, and don't forget to click the brush icon (otherwise you stay in classic click mode).
+Randomize tile variation affects the (nort, south, west, east) borders who will have a random model between the 4 possibles.
+
+When you paint more than one tile a time , uncheck "Move Field Item Editor on mouse drag" so you'll be able to move your brush freely, and check it again or click on the minimap to change the grid view.
 
 ## Terrain Tile Bulk Manipulation
 
