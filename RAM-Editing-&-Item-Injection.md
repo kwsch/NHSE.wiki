@@ -38,6 +38,9 @@ NHSE provides two methods for RAM Manipulation:
    * V1.10: `0xAE61F840`
        * For an island which has multiple player profiles, use this formula (1.10.0 only):  
          ``0xAE61F840 + (0x10E500 * (number of profiles on your island - 1))`` and convert it to hexadecimal.
+   * V1.11: `0xAED22840`
+       * For an island which has multiple player profiles, use this formula (1.10.0 only):  
+         ``0xAED22840 + (0x10E500 * (number of profiles on your island - 1))`` and convert it to hexadecimal.
 
 ## Accessing these features without a save file
 * You don't need to load a save file to access the RAM/Item injectors. From the main window (the small window, not the editor), press **CTRL-H** to bring up the hex editor, or **CTRL-I** to bring up the item editor.
