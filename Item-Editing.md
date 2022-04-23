@@ -4,7 +4,7 @@
 * Item colors for variant items are displayed in a label. These are internal color values the game has (ItemRemake), so they might not match exactly to what the item looks like in-game.
 * Items always have a default quantity of 1. 
     * Items that can stack use the "count" value to track how many *extra* the item has. If the `Count` of an item is 7 in NHSE, then you have a total of 8 of the item stack in-game.
-    * For items with **color/variation**, the "count" value is instead used to denote the variation.
+    * For items with **color/variation**, the "count" value is instead used to denote the variation. For items with a body and/or fabric variation add the two customization values together.
 * Orientation: the `Flag0` set the item orientation. If you set `Flag0` to 0, it should be the default display position. Setting Flag0 from 0 to 1,2,3 would rotate the item counter-clockwise 90 degrees respectively. Setting Flag0 to 20 will drop the item on the ground just like you dropping it in the game instead of placing them.
 * Durability is stored in uses, counting upwards. Whenever the uses hits the threshold for that item, it breaks.
 * Some items are handled differently. Please read the following sections for more information.
